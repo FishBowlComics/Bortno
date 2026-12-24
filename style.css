@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 16px 12px 48px 12px;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.wrap {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+a {
+  color: #00ff00;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #00cc00;
+}
+
+.top-nav {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #000000;
+  margin: 12px 0 18px 0;
+}
+
+h1 {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0 0 16px 0;
+  line-height: 1.2;
+}
+
+.panel {
+  width: 100%;
+  margin: 0 auto 16px auto;
+  border: 2px solid #000000;
+  background-color: #ffffff;
+}
+
+.panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+.caption {
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+  margin: 0 auto 18px auto;
+  max-width: 600px;
+}
+
+/* Optional collapsible chatlog (pure HTML, no JS needed) */
+details.chatlog {
+  max-width: 600px;
+  margin: 0 auto 18px auto;
+  border: 1px dashed #000000;
+  padding: 8px 12px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13px;
+}
+
+details.chatlog summary {
+  text-align: center;
+  cursor: pointer;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+details.chatlog p {
+  margin: 6px 0;
+}
+
+.commands {
+  margin: 18px 0 22px 0;
+}
+
+.commands a {
+  display: block;
+  margin: 4px 0;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 20px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid #000000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+.archive-list {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 14px;
+  line-height: 1.8;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 20px;
+  }
+  .commands a {
+    font-size: 18px;
+  }
+}
